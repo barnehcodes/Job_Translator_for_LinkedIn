@@ -1,0 +1,24 @@
+.ljt-chip {
+  display: block;
+  margin: 8px 0;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(10, 102, 194, 0.08);
+  color: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.ljt-chip button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #0a66c2;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ljt-chip button:hover {
+  text-decoration: underline;
+}

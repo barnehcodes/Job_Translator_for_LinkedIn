@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 260px; margin: 12px; font: 13px system-ui, sans-serif; }
+    h1 { font-size: 14px; margin: 0 0 10px; }
+    label { display: block; margin: 8px 0; }
+    select { width: 100%; margin-top: 4px; }
+    #status { margin-top: 10px; color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Job Translator for LinkedIn</h1>
+  <label><input type="checkbox" id="auto"> Translate automatically</label>
+  <label>Translate to
+    <select id="target">
+      <option value="en">English</option>
+      <option value="de">German</option>
+      <option value="fr">French</option>
+      <option value="es">Spanish</option>
+      <option value="ar">Arabic</option>
+    </select>
+  </label>
+  <label>Engine
+    <select id="engine">
+      <option value="auto">On-device, Google as fallback</option>
+      <option value="native">On-device only</option>
+      <option value="gtx">Google only</option>
+    </select>
+  </label>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
